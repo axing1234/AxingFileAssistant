@@ -1,0 +1,22 @@
+# Private app data
+ai_config.json
+file_organizer_config.json
+presets/
+undo.json
+keywords.json
+backups/
+recommendations.json
+.env
+.env.*
+# Python and local builds
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

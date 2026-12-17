@@ -1,0 +1,6 @@
+-r requirements.txt
+openpyxl>=3.1
+PyMuPDF>=1.20
+ExifRead>=3
+py7zr
+rarfile>=4
